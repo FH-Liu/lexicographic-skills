@@ -32,6 +32,8 @@ Distinguish a conventional expression from a productive phrase or a sentence ill
 
 Establish the permitted merge scope before consolidating entries across sources. Within an authorized reconciled entry, compare the referent, grammatical function, restrictions and examples. Combine equivalent senses, retaining their attested wordings in each language, contributors, locators, dialect claims and examples. Keep distinct meanings and referrals recoverable. Carry old-to-surviving form and sense mappings through all affected references. Assert a form–sense pairing only where the source supports it and the destination can represent it. Disclose any distinctions the destination cannot represent.
 
+When importing relations, preserve the author’s claim, attribution and any substantive linguistic qualification. Add public commentary only when it explains something beyond the relation fields. Keep import logs and repeated assessment labels in the offline register. Encode cross-references, borrowing direction, scope and confidence in their designated fields where available.
+
 When lexical analysis is requested, pass verified headword groups, sense attachments and example spans to [Families and Loans](../lexicographic-families-and-loans/SKILL.md).
 
 ## Work efficiently and deliver

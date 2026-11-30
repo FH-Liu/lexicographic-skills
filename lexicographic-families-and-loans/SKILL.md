@@ -37,6 +37,10 @@ When loans are requested, use the resulting families and singletons. Inspect eac
 
 Assess borrowing likelihood, donor identification, direction and route separately. Record a supported borrowing judgment even when the exact donor spelling or route remains unknown. State exactly which component, senses and member-specific models a proposal covers. When a printed source names a donor and a later analysis favours an intermediary or a narrower component, keep the original attribution and attach the qualification to that claim. Check any suspected transcription problem against the printed witness. Return a supported source correction to the import workflow. If new loan evidence changes a family judgment, reopen the affected grouping and its dependent claims.
 
+## Write relation commentary
+
+Use public commentary only for a linguistic observation a reader needs beyond the structured fields. For example, explain why a form points to an earlier Chinese stratum, identify a plausible intermediary, or attribute a narrower interpretation of a source claim. Give the relevant form or sense and the reason in a concise sentence. Leave commentary empty when the fields carry the full judgment. Store assessment logs, repeated confidence or scope labels, retrieval history and bookkeeping in the offline register. When the dictionary supports search annotations, mark only additional linguistic material in the note, such as a historical donor form.
+
 ## Work efficiently and deliver
 
 For long tasks, ask the user to allow parallel processing with three subagents unless already authorized. Assign distinct scopes and reconcile their judgments centrally. Batch related lookups and reuse verified evidence. Increase batch size when repeated setup or verification takes a large share of the time. Smaller batches suit complex comparisons. Record the coverage actually achieved, the unresolved limits and the exact next action.
