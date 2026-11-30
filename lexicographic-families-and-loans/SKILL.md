@@ -19,7 +19,11 @@ Combine repeated retrieval hits for a form pair and retain the routes that found
 | Merge entry formal variant | Alternative forms represent one lexeme. Preserve all source forms, meanings and locators under the surviving identity. |
 | Merge entry inflected form | The attested form realizes a grammatical distinction of the same lexeme. Preserve the surface form, its source meaning and the supported grammatical analysis. |
 
-Look for attested paradigms and stem alternations before interpreting an ending. A recurring suffix, a similar gloss or a plausible semantic story alone is weak evidence for a common lexical root. Use compound constituents when supported, even if other parts remain unexplained. Review each affected family before adding or merging members. A compound may belong to a family for each constituent. Shared membership alone gives no grounds to merge those families. Preserve unaffected membership confidence and reassess changed hypotheses.
+Look for attested paradigms and stem alternations before interpreting an ending. A recurring suffix, a similar gloss or a plausible semantic story alone is weak evidence for a common lexical root. Use compound constituents when supported, even if other parts remain unexplained.
+
+Before creating a set in any compound or singleton pass, check the proposed root against the current family inventory, including families accepted earlier in the same run. Search member forms, variants and recorded constituents as well as family labels. Reuse the existing family ID when the evidence supports the same root. Create a new set only when the proposed family has independent support and the search finds no existing set for that root.
+
+Assess each constituent and sense separately. An entry that supplies two distinct roots can carry a membership in each family, with its own form, constituent or sense restriction, evidence and confidence. Merge existing sets only when their members support the same root across the proposed grouping. Preserve unaffected membership confidence. See [checking existing families](references/analysis-workflow.md#checking-existing-families) for examples and what to record.
 
 Set search parameters using the corpus’s size, variation, independent root evidence and observed counterexamples. Derivatives, repeated attestations and matches inferred solely from the pattern do not independently confirm it. Keep linguistic confidence, supporting evidence and editorial review distinct. See [judging comparisons and search coverage](references/analysis-workflow.md).
 

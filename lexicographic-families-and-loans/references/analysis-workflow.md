@@ -6,6 +6,14 @@ Use the dictionary’s conventions to distinguish an independent subentry, an al
 
 Reuse these local decisions during the corpus-wide search. Missing forward targets can remain pending until the relevant evidence is available. New readings or a change in sense attachment can reopen a scoped judgment. Finishing a group establishes coverage of that group through the source-structure route alone.
 
+## Checking existing families
+
+For each proposed root, look up the entry and its source forms in the current register. Also search for the constituent as an independent word, in other compounds and derivatives, and under attested alternate spellings or stem forms. A singleton can match a family through any of its members. Follow former family IDs to the current set where mappings exist.
+
+Compare the actual memberships in each plausible set. Identify the form and sense, the position of the constituent, and what other source examples tell you about its meaning. If the same scoped membership is already recorded, attach any new evidence to it. If the root is represented and the occurrence is new, add the membership to that set. If two sets appear to duplicate a root, check their other members for different senses or constituents before proposing a merger. Leave an unresolved match open when the evidence cannot distinguish the roots. Record the candidate family IDs examined and the reason for reusing, creating or keeping sets separate in the existing decision record.
+
+For example, two Oroqen passes identified *gee* ‘street’ in *ajixuj gee* and *amaltaa gee*. Both selected the same constituent, corroborated by other street names, so the later pass should reuse the street family. Dagur *miagei jalag* ‘grain of the meat’ illustrates two valid memberships on one form. Record *miagei* under the flesh root and *jalag* under the line or marking root. Each membership keeps its own evidence and assessment. The same principle applies when different senses of a headword support different roots.
+
 ## Endpoints, evidence and confidence
 
 Record the exact forms, entry and sense identities, retrieval evidence, judgment and reason. For a proposed merger, identify the retained entry or base and the absorbed entry or inflected form. If the base is unattested, record the supported inflectional analysis without creating a lemma for the merger. An inflectional gloss may explain the surface form without adding a lexical sense. Check whether another same-spelling form, a second sense, or a different constituent calls for a separate comparison. Compare unassigned entries against assigned members as well as against one another.
