@@ -34,6 +34,8 @@ Establish the permitted merge scope before consolidating entries across sources.
 
 When importing relations, preserve the author’s claim, attribution and any substantive linguistic qualification. Add public commentary only when it explains something beyond the relation fields. Keep import logs and repeated assessment labels in the offline register. Encode cross-references, borrowing direction, scope and confidence in their designated fields where available.
 
+Where families and inherited comparisons share a family-cognate set, map a source comparison to its actual form and sense witnesses within that set. Carry borrowing assessments on the relevant set or a singleton, retaining the directional source testimony. After splitting a homonym, verify every affected child, membership and donor against its surviving Chinese definition or other original-language wording.
+
 When lexical analysis is requested, pass verified headword groups, sense attachments and example spans to [Families and Loans](../lexicographic-families-and-loans/SKILL.md).
 
 ## Work efficiently and deliver

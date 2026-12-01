@@ -41,3 +41,5 @@ Choose a working replication criterion after inspecting the number of independen
 Report the inventory and routes searched, the candidates resolved, and the new findings from each additional pass.
 
 In loan work, distinguish the number of borrowing hypotheses from the number of members carrying the proposed borrowed base. A derivative may inherit the component while developing its own meaning or taking a different full compound model. Check each affected member and retain explicit exceptions. A completed screen without a proposal leaves the ultimate origin open.
+
+For a whole-word donor, check what the recipient family actually compares. A set for the 山 constituent shared by the two Chinese province names 山西 and 山东 can carry evidence for that constituent. Record the two whole-name borrowings on their respective name families or singleton recipients. Recheck the same distinction for compounds with independent constituents, and redirect affected witnesses when a homonym is split.
